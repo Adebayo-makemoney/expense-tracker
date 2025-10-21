@@ -2,11 +2,15 @@
 
 A modern, responsive expense tracking application built with **React**, **Chart.js**, and **Tailwind CSS**.
 
-## 🖼 Screenshot
+## 🖼 Main Screenshot
 
 ![CoinTrack Screenshot main](./Screenshot.jpeg)
 
+## 🖼 Used Demo Screenshot
+
 ![CoinTrack Screenshot with analysis](./Screenshot_in-use.jpeg)
+
+## 🖼 Editing Budget And Expenses Screenshot
 
 ![CoinTrack Screenshot (edit budget and expenses)](./Screenshot_edit.jpeg)
 
