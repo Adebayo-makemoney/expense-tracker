@@ -204,3 +204,7 @@ npm run dev
 
 🌟 Built with passion by [Adebayo](https://github.com/Adebayo-makemoney/Adebayo-makemoney) using **React, Tailwind, and Chart.js**  
 ✨ Manage your money smarter with **CoinTrack**.
+
+---
+
+If you like my project don't forget to 🌟 it
